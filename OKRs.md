@@ -1,4 +1,4 @@
-# Objective 1: Enhance MVP User Experience:
+# Objective 1: Enhance MVP User Experience: Hola
 
 ## Key Results:
 * Increase user engagement by 30% within the next quarter through improved UI/UX features.
