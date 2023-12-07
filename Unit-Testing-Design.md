@@ -3,17 +3,11 @@
 
 
 `describe('App.vue', () => {
-
   it('should route to correct component on navigation link click', () => {
-
     // Initialize the App component
-
     // Simulate click on each navigation link
-
     // Assert if it routes to the correct component
-
   });
-
 });`
 
 
