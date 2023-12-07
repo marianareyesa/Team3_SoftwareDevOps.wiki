@@ -15,6 +15,8 @@
 
 # Unit Test 2: Informative Homepage (Home.vue)
 **Description:** Verify that the homepage loads with the correct content and information.
+
+
 `describe('Home.vue', () => {
   it('should display the welcome message and key information', () => {
     // Render the Home component
@@ -23,10 +25,14 @@
   });
 });
 `
+
+
 **Implementation:** Implement in a test file for Home.vue, like Home.spec.js.
 
 # Unit Test 3: Account Management (AppAccounts.vue)
 **Description:** Test that account details are correctly retrieved and displayed.
+
+
 `describe('AppAccounts.vue', () => {
   it('should display account details correctly', () => {
     // Render the AppAccounts component with mock account data
@@ -34,10 +40,14 @@
   });
 });
 `
+
+
 **Implementation:** Test file for AppAccounts.vue, e.g., AppAccounts.spec.js.
 
 # Unit Test 4: Secure Login (Ulogin.vue)
 **Description:** Test the login process including handling of correct and incorrect credentials.
+
+
 `describe('Ulogin.vue', () => {
   it('should handle login success and failure', () => {
     // Render the Ulogin component
@@ -46,10 +56,14 @@
   });
 });
 `
+
+
 **Implementation:** In a test file for Ulogin.vue, such as Ulogin.spec.js.
 
 # Unit Test 5: App Initialization (main.js and index.js)
 **Description:** Verify that the application initializes correctly with necessary configurations and routes.
+
+
 `describe('Application Initialization', () => {
   it('should initialize the app with correct configurations and routes', () => {
     // Initialize the main application
@@ -58,4 +72,6 @@
   });
 });
 `
+
+
 **Implementation:** In a main application test file, such as main.spec.js or index.spec.js.
