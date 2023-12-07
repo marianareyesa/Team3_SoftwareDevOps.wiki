@@ -1,5 +1,7 @@
 # Unit Test 1: Smooth Navigation (App.vue)
 **Description:** Ensure the navigation links in the App component route to the correct components.
+
+
 `describe('App.vue', () => {
   it('should route to correct component on navigation link click', () => {
     // Initialize the App component
@@ -7,6 +9,8 @@
     // Assert if it routes to the correct component
   });
 });`
+
+
 **Implementation:** Implement in a test file dedicated to App.vue, possibly App.spec.js.
 
 # Unit Test 2: Informative Homepage (Home.vue)
