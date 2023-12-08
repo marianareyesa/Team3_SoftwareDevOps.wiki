@@ -136,74 +136,122 @@ Production environment includes comprehensive monitoring and alerting systems.
 # DevOps Checklist Review and Decisions for Banking Application
 ## 1. Source Control
 **Decision:** Utilize Git for version control. Host the repository on GitHub.
+
+
 **Rationale:** Ensures version tracking, collaborative development, and integration with CI/CD pipelines.
 ## 2. Work Item Tracking
 **Decision:** Adopt tools like GitHub issues or Slack for tracking tasks, bugs, and features.
+
+
 **Rationale:** Facilitates organized development, prioritization, and tracking of work items.
 ## 3. CI/CD Pipeline
 **Decision:** Implement a CI/CD pipeline using GitHub Actions.
+
+
 **Rationale:** Automates the build, test, and deployment processes, ensuring rapid and reliable delivery of updates.
 ## 4. Testing Strategy
 **Decision:** Implement automated unit, integration, and end-to-end tests. Run tests as part of the CI pipeline.
+
+
 **Rationale:** Ensures code quality, early bug detection, and reduces manual testing effort.
 ## 5. Deployment Strategy
 **Decision:** Adopt blue-green or canary deployments for minimal downtime and safer rollouts.
+
+
 **Rationale:** Enables smooth and risk-managed updates, with easy rollback options.
 ## 6. Infrastructure as Code (IaC)
 **Decision:** Use  Azure Resource Manager to manage infrastructure.
+
+
 **Rationale:** Promotes consistency, repeatability, and automated infrastructure provisioning.
 ## 7. Configuration Management
 **Decision:** Externalize configuration, manage using Azure App Configuration or similar tools.
+
+
 **Rationale:** Separates configuration from code, facilitating easier and safer changes across environments.
 ## 8. Monitoring and Logging
-**Decision:** Implement Azure Monitor, Application Insights, or similar tools for monitoring; ELK Stack or Azure Monitor Logs for logging.
+**Decision:** Implement Azure Monitor, Application Insights, or similar tools for monitoring; Azure Monitor Logs for logging.
+
+
 **Rationale:** Provides insights into application performance, usage trends, and timely error detection.
 ## 9. Performance Tuning
 **Decision:** Regularly review performance metrics and tune application and database performance accordingly.
+
+
 **Rationale:** Ensures the application remains efficient and responsive under varying load conditions.
 ## 10. Security and Compliance
 **Decision:** Conduct regular security audits, adhere to compliance standards (such as GDPR, PCI DSS).
+
+
 **Rationale:** Protects sensitive data, ensures legal compliance, and builds user trust.
 ## 11. Disaster Recovery and Data Backup
 **Decision: **Implement a comprehensive disaster recovery plan and regular data backups.
+
+
 **Rationale:** Ensures data integrity and application availability in case of unforeseen incidents.
 ## 12. Feedback Loops
 Decision: Establish mechanisms for continuous feedback from end-users and stakeholders.
+
+
 Rationale: Facilitates continuous improvement and alignment with user needs and expectations.
 # DevSecOps Decisions for Banking Application Using GitHub Security
 ## 1. Source Code Analysis
 **Decision:** Integrate static application security testing (SAST) tools into the GitHub CI/CD pipeline.
+
+
 **Rationale:** Automatically scan source code for vulnerabilities or bad coding practices as part of the CI process.
 ## 2. Dependency Scanning
 **Decision:** Utilize GitHub's Dependabot or similar tools to scan dependencies for known vulnerabilities.
+
+
 **Rationale:** Ensures that third-party packages and libraries are up-to-date and secure.
 ## 3. Secrets Management
 **Decision:** Use GitHub Secrets or Azure Key Vault for managing sensitive information like API keys, credentials.
+
+
 **Rationale:** Protects secrets by keeping them out of the codebase and securely managing access.
 ## 4. Code Review Process
 **Decision:** Enforce code reviews using GitHub's pull request (PR) review system.
+
+
 **Rationale:** Promotes peer review of code changes, which helps catch security issues and improves code quality.
 ## 5. Dynamic Application Security Testing (DAST)
 **Decision:** Incorporate DAST tools to test the running application for vulnerabilities.
+
+
 **Rationale:** Complements SAST by identifying security flaws in a running application.
 ## 6. Security Training and Awareness
 **Decision:** Regularly conduct security training sessions for developers.
+
+
 **Rationale:** Educates team members on secure coding practices, common vulnerabilities, and their prevention.
 ## 7. Incident Response Plan
 **Decision:** Develop and maintain an incident response plan.
+
+
 **Rationale:** Ensures preparedness for handling and recovering from security breaches or incidents.
 ## 8. Automated Security Testing
 **Decision:** Integrate automated security testing tools within the development pipeline.
+
+
 **Rationale:** Detects and alerts on security issues early in the development cycle.
 ## 9. Infrastructure as Code Security
 **Decision:** Scan Infrastructure as Code (IaC) configurations for security issues.
+
+
 **Rationale:** Prevents deployment of insecure infrastructure configurations.
 ## 10. Continuous Monitoring
 **Decision:** Implement continuous monitoring using tools like Azure Monitor and Azure Security Center.
+
+
 **Rationale:** Detects security threats and anomalies in real-time.
 ## 11. Compliance Scanning
 **Decision:** Regularly scan and audit for compliance with security standards relevant to the banking sector.
+
+
 **Rationale:** Ensures adherence to industry regulations and standards.
 ## 12. Penetration Testing
-Decision: Conduct periodic penetration tests.
-Rationale: Identifies vulnerabilities that might be missed by automated tools.
+**Decision:** Conduct periodic penetration tests.
+
+
+**Rationale:** Identifies vulnerabilities that might be missed by automated tools.
