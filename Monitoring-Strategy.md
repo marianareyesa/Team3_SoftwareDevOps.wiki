@@ -35,7 +35,6 @@ The primary objective of the monitoring strategy is to ensure the reliability, p
 * Configure frontend and backend log and metric routing to Application Insights instances.
 
 5. Incident Response and SLIs/SLOs:
-* Collaborate with teams to define Service Level Indicators (SLIs) and Objectives (SLOs) for infrastructure resources.
 * Configure alerts based on SLIs/SLOs using Azure Monitor for proactive incident handling.
 
 6. Release Engineering and ChatOps Integration:
