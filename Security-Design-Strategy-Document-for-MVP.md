@@ -69,6 +69,8 @@ This document outlines the security strategy for our MVP, focusing on implementi
 
 ### Encryption in PostgreSQL:
 
+* Pipeline security strategy based on Microsoft Defender for Cloud (our way of monitoring security baselines).
+
 * Implemented network and data encryption in PostgreSQL.
 
 * Adhered to security baselines for encryption in PostgreSQL.
