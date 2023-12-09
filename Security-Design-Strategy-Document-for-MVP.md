@@ -5,11 +5,11 @@ This document outlines the security strategy for our MVP, focusing on implementi
 # Continuous Integration and Security Scanning
 ## Tool Integration in CI Pipeline:
 
-* Integration of linters and security code scanners (like CodeQL) into our CI pipeline.
+* Integration of linters into our CI pipeline.
 
-* Regularly running security scans to detect vulnerabilities early.
+* Regularly running security scans to detect vulnerabilities early: implementing codeQL and SFF scorecard workflows.
 
-* Enabled secret scanning in our private repository.
+* Enabled secret scanning and dependabot in our repositories. 
 
 ## Planned Actions
 
