@@ -51,6 +51,85 @@
 **4. Regular Backups and Patching:** Ensure regular backups and apply updates and patches to the database service promptly.
 
 
+# Vulnerability Disclosure Strategy
+
+## Overview
+
+This strategy outlines the procedures for reporting, managing, and communicating software vulnerabilities in the banking application, ensuring a responsible and effective response to security issues.
+
+## 1. Establish a Clear Reporting Process
+
+* **Dedicated Channels:** Create dedicated channels for reporting vulnerabilities, such as a specific email address or a secure web form.
+
+
+* **Guidelines for Reporting:** Provide clear guidelines on how to report vulnerabilities, including the kind of information that should be included (e.g., steps to reproduce the vulnerability, potential impact).
+
+## 2. Acknowledgment of Reports
+
+* **Immediate Response:** Acknowledge receipt of vulnerability reports promptly, ideally within 48 hours.
+
+
+* **Confirmation of Issue:** Confirm whether the reported issue is indeed a vulnerability.
+
+## 3. Assessment and Prioritization
+
+* **Severity Assessment:** Assess the severity of the vulnerability based on factors like impact, exploitability, and affected users.
+
+
+* **Prioritization:** Prioritize the handling of the vulnerability based on its severity and potential impact.
+
+## 4. Remediation and Mitigation
+
+* **Develop Fixes:** Develop patches or updates to remediate the vulnerability.
+
+
+* **Mitigation Strategies:** Provide temporary mitigation strategies to users if the immediate fix is not feasible.
+
+## 5. Communication Plan
+
+* **Internal Communication:** Keep internal teams informed about the vulnerability and the steps being taken.
+
+
+* **External Communication:** Prepare to communicate with users and stakeholders. Be transparent about the issue and the steps being taken to address it.
+
+## 6. Release and Disclosure
+
+* **Patch Release:** Release the patch/update in a timely manner.
+
+
+* **Public Disclosure:** After the patch release, publicly disclose the vulnerability details responsibly, respecting any agreed embargo periods with the reporter.
+
+## 7. Feedback Loop
+* **Feedback from Reporter:** Keep the reporter in the loop about the resolution process and get their feedback, particularly before public disclosure.
+
+
+* **Lessons Learned:** After resolving the issue, review the handling of the vulnerability to identify lessons learned and improve the process.
+
+
+## 8. Documentation and Tracking
+
+
+* **Vulnerability Tracking:** Maintain records of reported vulnerabilities, actions taken, and outcomes.
+
+
+* **Policy Documentation:** Publicly document your vulnerability disclosure policy to inform users and potential reporters.
+
+
+## 9. Legal and Regulatory Compliance
+
+
+* **Compliance Considerations:** Ensure that the disclosure process complies with relevant laws and regulations.
+
+
+* **Responsible Disclosure:** Follow principles of responsible disclosure, giving yourself time to fix the issue before it is publicly known, while being transparent with users.
+
+
+## 10. Community Engagement
+
+
+* **Engagement with Security Community:** Maintain an open line of communication with the security community. Consider participating in platforms like HackerOne or Bugcrowd for broader engagement.
+
+
 # General Practices
 **1. Continuous Monitoring and Auditing:** Use Azure Monitor and Azure Security Center for continuous monitoring. Regularly audit your environment for security compliance.
 
