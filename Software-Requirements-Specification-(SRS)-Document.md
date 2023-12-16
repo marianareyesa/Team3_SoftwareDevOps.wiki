@@ -367,8 +367,6 @@ The security architecture of the IE Bank MVP is constructed with critical contro
 
 # Scalability and Performance
 
-The architecture is designed to support a high volume of transactions and users. It employs load balancers, caching mechanisms, and database optimizations to ensure responsiveness and a smooth user experience.
-
 # Security and Compliance
 
 This section outlines the measures and protocols implemented to ensure the banking application MVP meets industry security standards and regulatory compliance requirements.
