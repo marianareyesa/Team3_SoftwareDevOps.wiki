@@ -6,7 +6,7 @@ This Software Requirements Specification (SRS) document provides a detailed over
 
 ## Scope
 
-The IE Bank MVP will provide a secure and user-friendly platform for customers to manage bank accounts, execute fund transfers, pay bills, and access various financial services online. This document covers the MVP phase, which will establish the core functionality required to launch the application into production with a focus on reliability, security, and user engagement.
+The IE Bank MVP will provide a secure and user-friendly platform for customers to manage bank accounts, execute fund transfers, and access various financial services online. This document covers the MVP phase, which will establish the core functionality required to launch the application into production with a focus on reliability, security, and user engagement.
 
 ## Definitions, Acronyms, and Abbreviations
 
